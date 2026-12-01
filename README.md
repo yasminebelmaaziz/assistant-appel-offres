@@ -1,8 +1,8 @@
 # Assistant de réponse aux appels d'offres cybersécurité
 
-Un assistant qui aide un cabinet de conseil à répondre aux **appels d'offres (AO) publics en cybersécurité** :
+Un assistant qui aide un cabinet de conseil à répondre aux appels d'offres (AO) publics en cybersécurité :
 il lit le dossier de consultation, retrouve les bons documents dans le corpus interne de l'entreprise
-et rédige un brouillon de réponse **en citant ses sources**, soumis ensuite à une validation humaine.
+et rédige un brouillon de réponse en citant ses sources, soumis ensuite à une validation humaine.
 
 ## Contexte et besoin
 
@@ -292,17 +292,6 @@ correctement détectée ; 2 tours de recherche élargie pour 3 exigences en éch
 - Le corpus interne est uniquement en Markdown.
 - Une seule date par document : une mission en cours est datée de sa dernière mise à jour, ce qui ne dit pas depuis
   quand elle dure. Deux champs, `date_debut` et `date_fin` (vide si en cours), seraient plus justes.
-- L'état de l'agent en pause est gardé en mémoire vive.
-- L'agent fait plus d'appels au LLM que le pipeline simple (30 contre environ 21 sur l'AO Lacq-Orthez),
+- l'état de l'agent en pause est gardé en mémoire vive
+- l'agent fait plus d'appels au LLM que le pipeline simple (30 contre environ 21 sur l'AO Lacq-Orthez),
   car il retente des exigences réellement absentes du corpus, ce qu'une recherche plus large ne peut pas corriger.
-
-**Prochaines étapes**
-- Recherche : retrouver le CV à jour quand la question porte sur un intervenant (filtre `type_document = cv`
-  quand l'exigence porte sur les moyens humains).
-- Ingestion automatique des avis via l'API open data du BOAMP, en incrémental.
-- Ingestion incrémentale : empreinte de chaque fichier, ne retraiter que les fichiers nouveaux ou modifiés.
-- Orchestration (`Makefile` ou Prefect).
-- Conteneurisation de l'API (Docker), la clé API passée en variable d'environnement.
-- Découpage par sections (titres, articles du RC) et comparaison avec le découpage par phrases.
-- Juge différent du rédacteur, et vérification manuelle d'un échantillon de jugements.
-- Checkpointer persistant (SQLite ou Postgres) pour l'agent.
