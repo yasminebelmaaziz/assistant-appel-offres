@@ -1,0 +1,20 @@
+{
+  "identifiant": "26-38279_sictiam_cyber",
+  "titre": "Solutions de cybersécurité et prestations associées (lot 2 : prestations intellectuelles cyber – audit, conseil, accompagnement)",
+  "acheteur": "SICTIAM (06)",
+  "date_envoi_publication": "2026-04-15",
+  "date_limite_reponse": null,
+  "type_avis": "avis d'attribution (lot 2 : ORNISEC) – marché mixte, lot 1 = fournitures/MSSP",
+  "reference_boamp": "26-38279",
+  "lien_avis": "https://www.boamp.fr/telechargements/FILES/PDF/2026/04/26-38279.pdf",
+  "lien_dce": "http://www.sictiam.fr",
+  "cpv": [
+    "48730000",
+    "48760000",
+    "72316000"
+  ],
+  "dce_telecharge": false,
+  "statut_dce": "Non téléchargé : accès réseau à boamp.fr et aux profils acheteurs bloqué depuis l'environnement cloud ; consultation close au 2026-11-29.",
+  "source_infos": "Lecture de l'avis PDF BOAMP le 2026-11-29 (extraction automatique, à vérifier).",
+  "documents": []
+}

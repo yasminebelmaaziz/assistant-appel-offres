@@ -1,0 +1,289 @@
+{
+  "resume": {
+    "top_k": 5,
+    "taille_chunk": 400,
+    "chevauchement": 50,
+    "modele_embeddings": "intfloat/multilingual-e5-base",
+    "nb_questions": 19,
+    "rappel_moyen": 0.933,
+    "precision_moyenne": 0.363,
+    "latence_recherche_moyenne_s": 0.805
+  },
+  "resultats": [
+    {
+      "id": "Q01",
+      "question": "Références d'audits de sécurité des systèmes d'information qualifiés PASSI réalisés pour des collectivités",
+      "sans_reponse": false,
+      "documents_trouves": [
+        "ref_01_audit_ssi_agglomeration.md",
+        "cv_02_auditeur_technique.md",
+        "00_presentation_entreprise.md",
+        "ref_08_audit_configuration_2021.md",
+        "ref_02_test_intrusion_departement.md"
+      ],
+      "latence_recherche_s": 14.668,
+      "rappel": 1.0,
+      "precision": 0.6
+    },
+    {
+      "id": "Q02",
+      "question": "Le cabinet est-il qualifié PASSI et sur quelles portées ?",
+      "sans_reponse": false,
+      "documents_trouves": [
+        "ref_02_test_intrusion_departement.md",
+        "cv_02_auditeur_technique.md",
+        "00_presentation_entreprise.md",
+        "meth_01_audit_organisationnel.md"
+      ],
+      "latence_recherche_s": 0.034,
+      "rappel": 1.0,
+      "precision": 0.25
+    },
+    {
+      "id": "Q03",
+      "question": "Référence de RSSI externalisé auprès d'une structure publique",
+      "sans_reponse": false,
+      "documents_trouves": [
+        "ref_04_rssi_externalise.md",
+        "cv_01_directeur_mission_gouvernance.md",
+        "cv_03_consultante_rgpd_dpo.md",
+        "cv_04_chef_projet_conformite.md",
+        "cv_02_auditeur_technique.md"
+      ],
+      "latence_recherche_s": 0.034,
+      "rappel": 1.0,
+      "precision": 0.4
+    },
+    {
+      "id": "Q04",
+      "question": "Accompagnement à la mise en conformité NIS2 et rédaction de PSSI adaptés aux petites collectivités",
+      "sans_reponse": false,
+      "documents_trouves": [
+        "ref_03_nis2_pssi_syndicat.md",
+        "meth_01_audit_organisationnel.md",
+        "cv_01_directeur_mission_gouvernance.md",
+        "cv_04_chef_projet_conformite.md",
+        "rep_01_memoire_audit_ssi.md"
+      ],
+      "latence_recherche_s": 0.046,
+      "rappel": 1.0,
+      "precision": 0.4
+    },
+    {
+      "id": "Q05",
+      "question": "Au moins deux intervenants ayant une certification DPO ou une formation juridique en protection des données",
+      "sans_reponse": false,
+      "documents_trouves": [
+        "rep_02_memoire_rgpd.md",
+        "cv_03_consultante_rgpd_dpo.md",
+        "cv_04_chef_projet_conformite.md",
+        "cv_01_directeur_mission_gouvernance.md",
+        "cv_02_auditeur_technique.md"
+      ],
+      "latence_recherche_s": 0.042,
+      "rappel": 1.0,
+      "precision": 0.6
+    },
+    {
+      "id": "Q06",
+      "question": "Méthodologie des tests d'intrusion et précautions pour ne pas perturber les services",
+      "sans_reponse": false,
+      "documents_trouves": [
+        "meth_02_test_intrusion.md",
+        "ref_02_test_intrusion_departement.md",
+        "cv_02_auditeur_technique.md",
+        "rep_01_memoire_audit_ssi.md",
+        "meth_04_gestion_crise.md"
+      ],
+      "latence_recherche_s": 0.035,
+      "rappel": 1.0,
+      "precision": 0.4
+    },
+    {
+      "id": "Q07",
+      "question": "Réalisation d'analyses d'impact (AIPD) et tenue du registre des traitements RGPD",
+      "sans_reponse": false,
+      "documents_trouves": [
+        "rep_02_memoire_rgpd.md",
+        "ref_05_rgpd_metropole.md",
+        "cv_03_consultante_rgpd_dpo.md",
+        "meth_02_test_intrusion.md",
+        "ref_09_ebios_rm_2020.md"
+      ],
+      "latence_recherche_s": 0.035,
+      "rappel": 1.0,
+      "precision": 0.6
+    },
+    {
+      "id": "Q08",
+      "question": "Préparation et animation d'exercices de crise cyber",
+      "sans_reponse": false,
+      "documents_trouves": [
+        "meth_04_gestion_crise.md",
+        "ref_06_exercice_crise_hopital.md",
+        "cv_05_consultant_crise_incident.md",
+        "00_presentation_entreprise.md",
+        "cv_01_directeur_mission_gouvernance.md"
+      ],
+      "latence_recherche_s": 0.033,
+      "rappel": 1.0,
+      "precision": 0.6
+    },
+    {
+      "id": "Q09",
+      "question": "Campagnes de sensibilisation et d'hameçonnage simulé avec des indicateurs de résultat",
+      "sans_reponse": false,
+      "documents_trouves": [
+        "ref_07_sensibilisation_commune.md",
+        "meth_05_sensibilisation.md",
+        "ref_06_exercice_crise_hopital.md",
+        "cv_04_chef_projet_conformite.md",
+        "ref_02_test_intrusion_departement.md"
+      ],
+      "latence_recherche_s": 0.038,
+      "rappel": 1.0,
+      "precision": 0.4
+    },
+    {
+      "id": "Q10",
+      "question": "Analyse de risques selon la méthode EBIOS Risk Manager",
+      "sans_reponse": false,
+      "documents_trouves": [
+        "ref_09_ebios_rm_2020.md",
+        "meth_03_ebios_rm.md",
+        "cv_01_directeur_mission_gouvernance.md",
+        "00_presentation_entreprise.md",
+        "rep_01_memoire_audit_ssi.md"
+      ],
+      "latence_recherche_s": 0.031,
+      "rappel": 1.0,
+      "precision": 0.4
+    },
+    {
+      "id": "Q11",
+      "question": "Exemple anonymisé de livrable ou de rapport d'audit",
+      "sans_reponse": false,
+      "documents_trouves": [
+        "rep_01_memoire_audit_ssi.md",
+        "meth_02_test_intrusion.md",
+        "cv_03_consultante_rgpd_dpo.md",
+        "cv_04_chef_projet_conformite.md",
+        "ref_08_audit_configuration_2021.md"
+      ],
+      "latence_recherche_s": 0.035,
+      "rappel": 1.0,
+      "precision": 0.2
+    },
+    {
+      "id": "Q12",
+      "question": "Profil et certifications de l'auditeur technique principal",
+      "sans_reponse": false,
+      "documents_trouves": [
+        "cv_02_auditeur_technique.md",
+        "rep_01_memoire_audit_ssi.md",
+        "cv_04_chef_projet_conformite.md",
+        "meth_02_test_intrusion.md",
+        "cv_01_directeur_mission_gouvernance.md"
+      ],
+      "latence_recherche_s": 0.032,
+      "rappel": 1.0,
+      "precision": 0.2
+    },
+    {
+      "id": "Q13",
+      "question": "Délai de démarrage d'une mission après réception du bon de commande",
+      "sans_reponse": false,
+      "documents_trouves": [
+        "rep_01_memoire_audit_ssi.md",
+        "meth_02_test_intrusion.md",
+        "00_presentation_entreprise.md",
+        "ref_08_audit_configuration_2021.md",
+        "ref_02_test_intrusion_departement.md"
+      ],
+      "latence_recherche_s": 0.033,
+      "rappel": 1.0,
+      "precision": 0.2
+    },
+    {
+      "id": "Q14",
+      "question": "Où et comment sont stockées les données confiées par les clients ?",
+      "sans_reponse": false,
+      "documents_trouves": [
+        "meth_02_test_intrusion.md",
+        "cv_03_consultante_rgpd_dpo.md",
+        "cv_04_chef_projet_conformite.md",
+        "ref_05_rgpd_metropole.md",
+        "meth_01_audit_organisationnel.md"
+      ],
+      "latence_recherche_s": 0.033,
+      "rappel": 0.0,
+      "precision": 0.0
+    },
+    {
+      "id": "Q15",
+      "question": "Le cabinet est-il lui-même certifié ISO 27001 ?",
+      "sans_reponse": false,
+      "documents_trouves": [
+        "00_presentation_entreprise.md",
+        "meth_01_audit_organisationnel.md",
+        "rep_01_memoire_audit_ssi.md",
+        "cv_04_chef_projet_conformite.md",
+        "cv_01_directeur_mission_gouvernance.md"
+      ],
+      "latence_recherche_s": 0.03,
+      "rappel": 1.0,
+      "precision": 0.2
+    },
+    {
+      "id": "Q16",
+      "question": "Références d'audits de cybersécurité de systèmes industriels ou de transport (ferroviaire, métro, énergie)",
+      "sans_reponse": true,
+      "documents_trouves": [
+        "meth_02_test_intrusion.md",
+        "rep_01_memoire_audit_ssi.md",
+        "cv_02_auditeur_technique.md",
+        "cv_01_directeur_mission_gouvernance.md",
+        "00_presentation_entreprise.md"
+      ],
+      "latence_recherche_s": 0.038
+    },
+    {
+      "id": "Q17",
+      "question": "Description du centre opérationnel de sécurité (SOC) du cabinet, ouvert 24 heures sur 24, et de sa qualification PDIS",
+      "sans_reponse": true,
+      "documents_trouves": [
+        "00_presentation_entreprise.md",
+        "cv_02_auditeur_technique.md",
+        "rep_01_memoire_audit_ssi.md",
+        "cv_04_chef_projet_conformite.md",
+        "meth_01_audit_organisationnel.md"
+      ],
+      "latence_recherche_s": 0.039
+    },
+    {
+      "id": "Q18",
+      "question": "Références d'exercices Red Team réalisés par le cabinet",
+      "sans_reponse": true,
+      "documents_trouves": [
+        "00_presentation_entreprise.md",
+        "cv_01_directeur_mission_gouvernance.md",
+        "meth_04_gestion_crise.md",
+        "cv_04_chef_projet_conformite.md",
+        "ref_08_audit_configuration_2021.md"
+      ],
+      "latence_recherche_s": 0.033
+    },
+    {
+      "id": "Q19",
+      "question": "Nombre de consultants basés dans l'agence de Marseille",
+      "sans_reponse": true,
+      "documents_trouves": [
+        "00_presentation_entreprise.md",
+        "cv_03_consultante_rgpd_dpo.md",
+        "cv_01_directeur_mission_gouvernance.md",
+        "cv_02_auditeur_technique.md"
+      ],
+      "latence_recherche_s": 0.03
+    }
+  ]
+}

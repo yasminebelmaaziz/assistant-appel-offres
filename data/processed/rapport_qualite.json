@@ -1,0 +1,36 @@
+{
+  "date_execution": "2026-11-30T18:05:56",
+  "parametres": {
+    "taille_chunk": 400,
+    "chevauchement": 50
+  },
+  "fichiers": {
+    "lus": 56,
+    "en_echec": 0,
+    "en_echec_par_etape": {},
+    "taux_parsing_reussi": 1.0,
+    "echecs": []
+  },
+  "documents": {
+    "nombre": 87,
+    "par_corpus": {
+      "appels_offres": 41,
+      "corpus_interne": 46
+    },
+    "vides": [],
+    "doublons": [],
+    "metadonnees_manquantes": {},
+    "obsoletes": [
+      "corpus_interne/cv_11_intervenant_b_auditeur_2022_ancien.md",
+      "corpus_interne/pres_01_plaquette_commerciale_2021.md"
+    ]
+  },
+  "chunks": {
+    "nombre": 196,
+    "tokens_min": 42,
+    "tokens_moyen": 298.2,
+    "tokens_max": 400,
+    "trop_longs": []
+  },
+  "alertes": []
+}

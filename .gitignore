@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+.env
+
+data/vector_store/
+
+.cache/
+models/
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

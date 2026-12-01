@@ -1,0 +1,189 @@
+[
+  {
+    "identifiant": "26-58568_cap_territoires",
+    "titre": "Fournitures de prestations de services de cybersécurité et prestations associées (lot 1 détection/réponse à incident, lot 2 audit, conseil et accompagnement cyber)",
+    "acheteur": "CAP Territoires (60)",
+    "date_envoi_publication": "2026-06-12",
+    "date_limite_reponse": "2026-07-30",
+    "type_avis": "avis de marché",
+    "reference_boamp": "26-58568",
+    "lien_avis": "https://www.boamp.fr/telechargements/FILES/PDF/2026/06/26-58568.pdf",
+    "lien_dce": "https://www.marches-securises.fr/",
+    "cpv": [
+      "72500000",
+      "72611000",
+      "72800000",
+      "72220000"
+    ],
+    "dce_telecharge": false,
+    "statut_dce": "DCE officiel non récupérable (consultation close, sites inaccessibles). RC et CCTP reconstitués le 2026-11-29 à partir de l'avis BOAMP réel : objet, acheteur, lots et CPV réels ; autres clauses fictives.",
+    "source_infos": "Lecture de l'avis PDF BOAMP le 2026-11-29 (extraction automatique, à vérifier).",
+    "documents": [
+      {
+        "type": "RC",
+        "fichier": "reconstitue/RC.pdf",
+        "origine": "reconstitué"
+      },
+      {
+        "type": "CCTP",
+        "fichier": "reconstitue/CCTP.pdf",
+        "origine": "reconstitué"
+      }
+    ]
+  },
+  {
+    "identifiant": "26-23362_mel_ssi_rgpd",
+    "titre": "Centrale d'achat métropolitaine : prestations de service en sécurité des SI et mise en conformité RGPD (lot 1 SSI PASSI, lot 2 RGPD)",
+    "acheteur": "Métropole européenne de Lille",
+    "date_envoi_publication": "2026-03-06",
+    "date_limite_reponse": "2026-04-20",
+    "type_avis": "avis de marché",
+    "reference_boamp": "26-23362",
+    "lien_avis": "https://www.boamp.fr/telechargements/FILES/PDF/2026/03/26-23362.pdf",
+    "lien_dce": "https://marchespublics596280.fr/entreprise/consultation/582542?orgAcronyme=5C371",
+    "cpv": [
+      "72810000"
+    ],
+    "dce_telecharge": false,
+    "statut_dce": "DCE officiel non récupérable (consultation close, sites inaccessibles). RC et CCTP reconstitués le 2026-11-29 à partir de l'avis BOAMP réel : objet, acheteur, lots et CPV réels ; autres clauses fictives.",
+    "source_infos": "Lecture de l'avis PDF BOAMP le 2026-11-29 (extraction automatique, à vérifier).",
+    "documents": [
+      {
+        "type": "RC",
+        "fichier": "reconstitue/RC.pdf",
+        "origine": "reconstitué"
+      },
+      {
+        "type": "CCTP",
+        "fichier": "reconstitue/CCTP.pdf",
+        "origine": "reconstitué"
+      }
+    ]
+  },
+  {
+    "identifiant": "26-9502_lacq_orthez_audit_ssi",
+    "titre": "Prestation d'audit de la sécurité des systèmes d'information (réf. 2026_AUDIT_SYST_INFO)",
+    "acheteur": "Communauté de communes de Lacq-Orthez",
+    "date_envoi_publication": "2026-01-28",
+    "date_limite_reponse": "2026-02-18",
+    "type_avis": "avis de marché",
+    "reference_boamp": "26-9502",
+    "lien_avis": "https://www.boamp.fr/telechargements/FILES/PDF/2026/01/26-9502.pdf",
+    "lien_dce": null,
+    "cpv": [],
+    "dce_telecharge": false,
+    "statut_dce": "DCE officiel non récupérable (consultation close, sites inaccessibles). RC et CCTP reconstitués le 2026-11-29 à partir de l'avis BOAMP réel : objet, acheteur, lots et CPV réels ; autres clauses fictives.",
+    "source_infos": "Lecture de l'avis PDF BOAMP le 2026-11-29 (extraction automatique, à vérifier).",
+    "documents": [
+      {
+        "type": "RC",
+        "fichier": "reconstitue/RC.pdf",
+        "origine": "reconstitué"
+      },
+      {
+        "type": "CCTP",
+        "fichier": "reconstitue/CCTP.pdf",
+        "origine": "reconstitué"
+      }
+    ]
+  },
+  {
+    "identifiant": "26-55633_tisseo_audit_cyber",
+    "titre": "Prestations d'audits cybersécurité de la ligne C du métro toulousain (audits archi, config, orga/physique, test d'intrusion, PASSI)",
+    "acheteur": "Tisséo Ingénierie pour Tisséo Collectivités",
+    "date_envoi_publication": "2026-06-05",
+    "date_limite_reponse": null,
+    "type_avis": "avis de préinformation (avis de marché annoncé le 2026-07-08)",
+    "reference_boamp": "26-55633",
+    "lien_avis": "https://www.boamp.fr/telechargements/FILES/PDF/2026/06/26-55633.pdf",
+    "lien_dce": "http://tisseo.marches-publics.info/",
+    "cpv": [
+      "72810000"
+    ],
+    "dce_telecharge": false,
+    "statut_dce": "DCE officiel non récupérable (consultation close, sites inaccessibles). RC et CCTP reconstitués le 2026-11-29 à partir de l'avis BOAMP réel : objet, acheteur, lots et CPV réels ; autres clauses fictives.",
+    "source_infos": "Lecture de l'avis PDF BOAMP le 2026-11-29 (extraction automatique, à vérifier).",
+    "documents": [
+      {
+        "type": "RC",
+        "fichier": "reconstitue/RC.pdf",
+        "origine": "reconstitué"
+      },
+      {
+        "type": "CCTP",
+        "fichier": "reconstitue/CCTP.pdf",
+        "origine": "reconstitué"
+      }
+    ]
+  },
+  {
+    "identifiant": "26-36050_sitiv_gouvernance_cyber",
+    "titre": "Services de gouvernance, d'audit, d'expertise et de sensibilisation en cybersécurité (3 lots : AMOA SSI, cyber offensive, audit gouvernance SSI)",
+    "acheteur": "SITIV",
+    "date_envoi_publication": "2026-04-09",
+    "date_limite_reponse": null,
+    "type_avis": "avis d'attribution (FORMIND, LEXFO, AVANGARDE)",
+    "reference_boamp": "26-36050",
+    "lien_avis": "https://www.boamp.fr/telechargements/FILES/PDF/2026/04/26-36050.pdf",
+    "lien_dce": "https://www.marches-publics.info",
+    "cpv": [
+      "72246000",
+      "72810000"
+    ],
+    "dce_telecharge": false,
+    "statut_dce": "DCE officiel non récupérable (consultation close, sites inaccessibles). RC et CCTP reconstitués le 2026-11-29 à partir de l'avis BOAMP réel : objet, acheteur, lots et CPV réels ; autres clauses fictives.",
+    "source_infos": "Lecture de l'avis PDF BOAMP le 2026-11-29 (extraction automatique, à vérifier).",
+    "documents": [
+      {
+        "type": "RC",
+        "fichier": "reconstitue/RC.pdf",
+        "origine": "reconstitué"
+      },
+      {
+        "type": "CCTP",
+        "fichier": "reconstitue/CCTP.pdf",
+        "origine": "reconstitué"
+      }
+    ]
+  },
+  {
+    "identifiant": "26-38229_manche_numerique_ssi",
+    "titre": "Prestations de sécurité pour le SI de Manche Numérique (lot 1 conseil SSI PACS, lot 2 audit SSI PASSI) – relance",
+    "acheteur": "SM Manche Numérique",
+    "date_envoi_publication": "2026-04-15",
+    "date_limite_reponse": null,
+    "type_avis": "avis d'attribution (ORNISEC, 2 lots)",
+    "reference_boamp": "26-38229",
+    "lien_avis": "https://www.boamp.fr/telechargements/FILES/PDF/2026/04/26-38229.pdf",
+    "lien_dce": "https://www.marches-publics.info",
+    "cpv": [
+      "72500000",
+      "72222000",
+      "72600000"
+    ],
+    "dce_telecharge": false,
+    "statut_dce": "Non téléchargé : accès réseau à boamp.fr et aux profils acheteurs bloqué depuis l'environnement cloud ; consultation close au 2026-11-29.",
+    "source_infos": "Lecture de l'avis PDF BOAMP le 2026-11-29 (extraction automatique, à vérifier).",
+    "documents": []
+  },
+  {
+    "identifiant": "26-38279_sictiam_cyber",
+    "titre": "Solutions de cybersécurité et prestations associées (lot 2 : prestations intellectuelles cyber – audit, conseil, accompagnement)",
+    "acheteur": "SICTIAM (06)",
+    "date_envoi_publication": "2026-04-15",
+    "date_limite_reponse": null,
+    "type_avis": "avis d'attribution (lot 2 : ORNISEC) – marché mixte, lot 1 = fournitures/MSSP",
+    "reference_boamp": "26-38279",
+    "lien_avis": "https://www.boamp.fr/telechargements/FILES/PDF/2026/04/26-38279.pdf",
+    "lien_dce": "http://www.sictiam.fr",
+    "cpv": [
+      "48730000",
+      "48760000",
+      "72316000"
+    ],
+    "dce_telecharge": false,
+    "statut_dce": "Non téléchargé : accès réseau à boamp.fr et aux profils acheteurs bloqué depuis l'environnement cloud ; consultation close au 2026-11-29.",
+    "source_infos": "Lecture de l'avis PDF BOAMP le 2026-11-29 (extraction automatique, à vérifier).",
+    "documents": []
+  }
+]

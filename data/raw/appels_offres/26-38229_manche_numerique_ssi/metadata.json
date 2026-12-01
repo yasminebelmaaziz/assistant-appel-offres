@@ -1,0 +1,20 @@
+{
+  "identifiant": "26-38229_manche_numerique_ssi",
+  "titre": "Prestations de sécurité pour le SI de Manche Numérique (lot 1 conseil SSI PACS, lot 2 audit SSI PASSI) – relance",
+  "acheteur": "SM Manche Numérique",
+  "date_envoi_publication": "2026-04-15",
+  "date_limite_reponse": null,
+  "type_avis": "avis d'attribution (ORNISEC, 2 lots)",
+  "reference_boamp": "26-38229",
+  "lien_avis": "https://www.boamp.fr/telechargements/FILES/PDF/2026/04/26-38229.pdf",
+  "lien_dce": "https://www.marches-publics.info",
+  "cpv": [
+    "72500000",
+    "72222000",
+    "72600000"
+  ],
+  "dce_telecharge": false,
+  "statut_dce": "Non téléchargé : accès réseau à boamp.fr et aux profils acheteurs bloqué depuis l'environnement cloud ; consultation close au 2026-11-29.",
+  "source_infos": "Lecture de l'avis PDF BOAMP le 2026-11-29 (extraction automatique, à vérifier).",
+  "documents": []
+}

@@ -1,0 +1,15 @@
+# Index des appels d'offres cyber (BOAMP 2026)
+
+État au 29/11/2026. DCE officiels non récupérables (consultations closes). **Pour les AO 1 à 5, un RC et un CCTP reconstitués** (PDF texte) sont dans `<identifiant>/reconstitue/` : objet, acheteur, lots et CPV viennent de l'avis réel, le reste est fictif mais vraisemblable. Les AO 6 et 7 n'ont que leurs métadonnées.
+
+| # | Réf. BOAMP | Objet | Acheteur | Envoi | Limite | Type | Avis | DCE / profil |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 26-58568 | Fournitures de prestations de services de cybersécurité et prestations associées (lot 1 détection/réponse à incident, lot 2 audit, conseil et accompagnement cyber) | CAP Territoires (60) | 2026-06-12 | 2026-07-30 | avis de marché | [PDF](https://www.boamp.fr/telechargements/FILES/PDF/2026/06/26-58568.pdf) | https://www.marches-securises.fr/ |
+| 2 | 26-23362 | Centrale d'achat métropolitaine : prestations de service en sécurité des SI et mise en conformité RGPD (lot 1 SSI PASSI, lot 2 RGPD) | Métropole européenne de Lille | 2026-03-06 | 2026-04-20 | avis de marché | [PDF](https://www.boamp.fr/telechargements/FILES/PDF/2026/03/26-23362.pdf) | https://marchespublics596280.fr/entreprise/consultation/582542?orgAcronyme=5C371 |
+| 3 | 26-9502 | Prestation d'audit de la sécurité des systèmes d'information (réf. 2026_AUDIT_SYST_INFO) | Communauté de communes de Lacq-Orthez | 2026-01-28 | 2026-02-18 | avis de marché | [PDF](https://www.boamp.fr/telechargements/FILES/PDF/2026/01/26-9502.pdf) | non indiqué |
+| 4 | 26-55633 | Prestations d'audits cybersécurité de la ligne C du métro toulousain (audits archi, config, orga/physique, test d'intrusion, PASSI) | Tisséo Ingénierie pour Tisséo Collectivités | 2026-06-05 | – | avis de préinformation (avis de marché annoncé le 2026-07-08) | [PDF](https://www.boamp.fr/telechargements/FILES/PDF/2026/06/26-55633.pdf) | http://tisseo.marches-publics.info/ |
+| 5 | 26-36050 | Services de gouvernance, d'audit, d'expertise et de sensibilisation en cybersécurité (3 lots : AMOA SSI, cyber offensive, audit gouvernance SSI) | SITIV | 2026-04-09 | – | avis d'attribution (FORMIND, LEXFO, AVANGARDE) | [PDF](https://www.boamp.fr/telechargements/FILES/PDF/2026/04/26-36050.pdf) | https://www.marches-publics.info |
+| 6 | 26-38229 | Prestations de sécurité pour le SI de Manche Numérique (lot 1 conseil SSI PACS, lot 2 audit SSI PASSI) – relance | SM Manche Numérique | 2026-04-15 | – | avis d'attribution (ORNISEC, 2 lots) | [PDF](https://www.boamp.fr/telechargements/FILES/PDF/2026/04/26-38229.pdf) | https://www.marches-publics.info |
+| 7 | 26-38279 | Solutions de cybersécurité et prestations associées (lot 2 : prestations intellectuelles cyber – audit, conseil, accompagnement) | SICTIAM (06) | 2026-04-15 | – | avis d'attribution (lot 2 : ORNISEC) – marché mixte, lot 1 = fournitures/MSSP | [PDF](https://www.boamp.fr/telechargements/FILES/PDF/2026/04/26-38279.pdf) | http://www.sictiam.fr |
+
+Écartés après lecture : 26-17016 (audits ISO non SSI, Armées), 26-13850 (assistance technique IT générale), 26-54388 (data), 26-20073 (« SSI » = sécurité incendie), 26-31040 (assurance).

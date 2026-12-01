@@ -1,0 +1,30 @@
+{
+  "identifiant": "26-36050_sitiv_gouvernance_cyber",
+  "titre": "Services de gouvernance, d'audit, d'expertise et de sensibilisation en cybersécurité (3 lots : AMOA SSI, cyber offensive, audit gouvernance SSI)",
+  "acheteur": "SITIV",
+  "date_envoi_publication": "2026-04-09",
+  "date_limite_reponse": null,
+  "type_avis": "avis d'attribution (FORMIND, LEXFO, AVANGARDE)",
+  "reference_boamp": "26-36050",
+  "lien_avis": "https://www.boamp.fr/telechargements/FILES/PDF/2026/04/26-36050.pdf",
+  "lien_dce": "https://www.marches-publics.info",
+  "cpv": [
+    "72246000",
+    "72810000"
+  ],
+  "dce_telecharge": false,
+  "statut_dce": "DCE officiel non récupérable (consultation close, sites inaccessibles). RC et CCTP reconstitués le 2026-11-29 à partir de l'avis BOAMP réel : objet, acheteur, lots et CPV réels ; autres clauses fictives.",
+  "source_infos": "Lecture de l'avis PDF BOAMP le 2026-11-29 (extraction automatique, à vérifier).",
+  "documents": [
+    {
+      "type": "RC",
+      "fichier": "reconstitue/RC.pdf",
+      "origine": "reconstitué"
+    },
+    {
+      "type": "CCTP",
+      "fichier": "reconstitue/CCTP.pdf",
+      "origine": "reconstitué"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+#configuration outils de dev
+
+[tool.pytest.ini_options]
+addopts = "-p no:langsmith_plugin"
